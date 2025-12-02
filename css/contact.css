@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #f5f6fa;
+    color: #1a1a1a;
+}
+
+/* HERO */
+.hero {
+    background: #283891;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 2.6rem;
+    margin-bottom: 8px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    opacity: 0.85;
+}
+
+/* CONTACT SECTION */
+.contact-section {
+    padding: 60px 6%;
+}
+
+.contact-container {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* FORM */
+form {
+    flex: 1;
+    min-width: 280px;
+    background: white;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+form h2 {
+    margin-bottom: 25px;
+    color: #283891;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+button {
+    background: #f9c646;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e0b536;
+}
+
+/* Form message */
+.form-message {
+    margin-top: 15px;
+    font-weight: 600;
+    color: green;
+}
+
+/* MAP */
+.map-container {
+    flex: 1;
+    min-width: 280px;
+    height: 400px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* RESPONSIVE */
+@media(max-width: 900px){
+    .contact-container {
+        flex-direction: column;
+    }
+}

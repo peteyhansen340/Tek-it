@@ -1,0 +1,73 @@
+/* Global */
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #f5f6fa;
+    color: #1a1a1a;
+}
+
+/* Hero Header */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: #283891; /* Tek-IT blue */
+    color: white;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    opacity: 0.85;
+}
+
+/* Services Section */
+.services-section {
+    padding: 60px 6%;
+}
+
+.services-grid {
+    display: grid;
+    gap: 30px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+/* Cards */
+.service-card {
+    background: white;
+    padding: 35px 28px;
+    border-radius: 14px;
+    transition: 0.25s ease;
+    border: 2px solid transparent;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    border-color: #f9c646; /* Gold highlight */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* Icons */
+.service-icon svg {
+    color: #283891;
+    margin-bottom: 18px;
+}
+
+/* Text */
+.service-card h3 {
+    margin: 0 0 10px;
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: #283891;
+}
+
+.service-card p {
+    margin: 0;
+    line-height: 1.5;
+    font-size: 0.95rem;
+    color: #333;
+}

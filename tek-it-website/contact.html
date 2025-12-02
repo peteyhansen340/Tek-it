@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Tek-IT</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+<header class="hero">
+    <h1>Contact Us</h1>
+    <p>We’d love to hear from you! Fill out the form or reach out directly.</p>
+</header>
+
+<section class="contact-section">
+
+    <div class="contact-container">
+
+        <!-- Contact Form -->
+        <form id="contactForm">
+            <h2>Send Us a Message</h2>
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="(123) 456-7890">
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Type your message here..." rows="5" required></textarea>
+
+            <button type="submit">Submit</button>
+            <p id="formMessage" class="form-message"></p>
+        </form>
+
+        <!-- Optional Map Placeholder -->
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18..." 
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="contact.js"></script>
+
+</body>
+</html>

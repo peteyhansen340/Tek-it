@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Tek-IT</title>
+  <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+
+<header class="hero">
+  <h1>Project Gallery</h1>
+  <p>A look at recent installations, setups, and IT solutions.</p>
+</header>
+
+<section class="gallery-section">
+  <!-- FILTER BUTTONS -->
+  <div class="filter-buttons">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="security">Security</button>
+    <button data-filter="networking">Networking</button>
+    <button data-filter="smart-home">Smart Home</button>
+  </div>
+
+  <!-- GALLERY GRID -->
+  <div class="gallery-grid">
+
+    <div class="gallery-item wide security fade-in">
+      <img src="assets/gallery1.jpg" alt="Security Project 1">
+    </div>
+
+    <div class="gallery-item tall networking fade-in">
+      <img src="assets/gallery2.jpg" alt="Networking Project 2">
+    </div>
+
+    <div class="gallery-item smart-home fade-in">
+      <img src="assets/gallery3.jpg" alt="Smart Home Project 3">
+    </div>
+
+    <div class="gallery-item security fade-in">
+      <img src="assets/gallery4.jpg" alt="Security Project 4">
+    </div>
+
+    <div class="gallery-item wide networking fade-in">
+      <img src="assets/gallery5.jpg" alt="Networking Project 5">
+    </div>
+
+    <div class="gallery-item tall smart-home fade-in">
+      <img src="assets/gallery6.jpg" alt="Smart Home Project 6">
+    </div>
+
+    <!-- Hidden items initially for Load More -->
+    <div class="gallery-item security fade-in hidden">
+      <img src="assets/gallery7.jpg" alt="Security Project 7">
+    </div>
+
+    <div class="gallery-item networking fade-in hidden">
+      <img src="assets/gallery8.jpg" alt="Networking Project 8">
+    </div>
+
+  </div>
+
+  <div class="load-more-container">
+    <button id="loadMoreBtn">Load More</button>
+  </div>
+
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox">
+  <span class="close">&times;</span>
+  <img class="lightbox-img" src="" alt="">
+</div>
+
+<script src="gallery.js"></script>
+</body>
+</html>
